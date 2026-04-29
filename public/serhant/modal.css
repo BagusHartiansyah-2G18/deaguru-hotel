@@ -1,0 +1,1643 @@
+#modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb>.modal-content {
+        padding: 20px;
+        -webkit-align-items: unset;
+        -webkit-box-align: unset;
+        -ms-flex-align: unset;
+        align-items: unset;
+        -webkit-box-pack: unset;
+        -ms-flex-pack: unset;
+        -webkit-justify-content: unset;
+        justify-content: unset;
+    }
+
+    @media (min-width: 1024.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb>.modal-content {
+            padding:32px;
+        }
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb>.modal-content {
+            padding:1.67vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb>.close {
+        display: none;
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup {
+        width: 100%;
+        max-width: 378px;
+        margin: auto;
+        background-color: #fff;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup {
+            max-width:19.7vw;
+            border-radius: .4vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__header {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        gap: 16px;
+        padding: 20px 40px;
+        background-color: var(--greys-g-1, #F7F7F7);
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__header {
+            padding:1.04vw 2.08vw;
+            gap: .83vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__title {
+        margin: 0;
+        color: var(--titleColor, #001A72);
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__close {
+        margin-left: auto;
+        -webkit-flex: 0 0 auto;
+        -ms-flex: 0 0 auto;
+        flex: 0 0 auto;
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__body {
+        padding: 32px 40px 48px;
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__body {
+            padding:1.67vw 2.08vw 2.5vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__icon {
+        display: block;
+        margin-bottom: 32px;
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__icon::after {
+        display: block;
+        background: url('https://media-production.lp-cdn.com/media/1d874624-a36f-4db5-b548-227a77139bf4') center/cover no-repeat;
+        width: 140px;
+        height: 124px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__icon::after {
+            margin-bottom:1.67vw;
+            width: 7.29vw;
+            height: 6.46vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__button-group {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-flex-wrap: wrap;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__button-group {
+            gap:.83vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__button-group:not(:last-child) {
+        margin-bottom: 24px;
+    }
+
+    @media (min-width: 1920.02px) {
+        #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__button-group:not(:last-child) {
+            margin-bottom:1.25vw;
+        }
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__button {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        width: 100%;
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__text {
+        color: var(--greys-g-9-darker-blue, #686868);
+        text-align: center;
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__text:last-child {
+        margin-bottom: 0;
+    }
+
+    #modal-801d77eb-c2f7-4fa9-8e25-4779fb6a9dfb .login-popup__link {
+        color: var(--titleColor, #001A72);
+        font-weight: 700;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content {
+        background-color: white;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign {
+        padding: 0!important;
+        padding-bottom: 0!important;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .lp-title-group {
+        margin-bottom: 0;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .ebook-download__main-content {
+        margin-inline:auto;}
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .ebook-download__main-content form {
+        margin-bottom: 0;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .ebook-download__main-content h3 {
+        color: var(--primary-rich-blue, #001A72);
+        margin-bottom: 1rem;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .ebook-download__main-content p {
+        color: var(--lp-color-primary-g-10);
+        margin-bottom: 1.3rem!important;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .lp-disclaimer {
+        margin: 2rem 0;
+        color: #787878;
+        line-height: var(--lineHeight);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .lp-disclaimer a {
+        font-weight: 700;
+        color: var(--primary-rich-blue, #001A72);
+        text-decoration-color: transparent!important;
+        text-underline-offset: 3px;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .lp-disclaimer a:hover,#modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .lp-disclaimer a:focus,#modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .lp-disclaimer a:active {
+        text-decoration-color: var(--lp-color-primary-5-600)!important;
+        color: var(--lp-color-primary-accent-hover);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .download-form__footer.redesign .download-form__submit-btn {
+        position: relative;
+        font-size: 0;
+        display: -webkit-inline-box;
+        display: -webkit-inline-flex;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .download-form__footer.redesign .download-form__submit-btn:before {
+        content: 'Download Guide';
+        font-size: 0.875rem;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .download-form__footer.redesign .download-form__submit-btn:after {
+        content: "";
+        display: inline-block;
+        width: var(--icon-size-large);
+        height: var(--icon-size-large);
+        vertical-align: middle;
+        background: currentColor;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-image: var(--lp-icon-download-2);
+        mask-image: var(--lp-icon-download-2);
+        margin-left: 1rem;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input {
+        border-color: var(--lp-color-primary-5-300);
+        color: var(--lp-color-primary-5-600);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input:active,#modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input:focus {
+        border-color: var(--lp-color-primary-5-600)!important;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group .uf-cus-sel-toggle.is-placeholder {
+        border-color: rgba(0, 0, 0, .4);
+        color: rgba(0, 0, 0, .4);
+    }
+
+    @media (min-width: 993px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content {
+            position:relative;
+        }
+
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            -webkit-transform: translate(-17%, 17%);
+            -moz-transform: translate(-17%, 17%);
+            -ms-transform: translate(-17%, 17%);
+            transform: translate(-17%, 17%);
+            width: 46vw;
+            height: 43vw;
+            background-repeat: no-repeat;
+            background-color: var(--lp-color-primary-accent);
+            -webkit-mask-image: var(--lp-icon-serhant-logo);
+            display: inline-block;
+            vertical-align: middle;
+            -webkit-mask-position: center;
+            -webkit-mask-position: center;
+            mask-position: center;
+            -webkit-mask-size: contain;
+            -webkit-mask-size: contain;
+            mask-size: contain;
+            -webkit-mask-repeat: no-repeat;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+        }
+
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .ebook-download.redesign .ebook-download__main-content {
+            margin-left: auto;
+            margin-right: 0;
+        }
+    }
+
+    @media (max-width: 560px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .lp-container {
+            padding-inline:1.5rem;
+        }
+    }
+
+    @media (min-width: 993px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .modal-content .lp-container {
+            max-width:1500px;
+            padding-inline:0;padding-right: 110px;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .lp-close-icon {
+        display: none!important;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close {
+        top: 2.5rem;
+        right: 2.5rem;
+        border-radius: var(--border-radius);
+        display: -webkit-inline-box;
+        display: -webkit-inline-flex;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+        padding: 0;
+        width: var(--icon-circle-size);
+        height: var(--icon-circle-size);
+        border: 1px solid var(--lp-color-primary-5-300);
+        color: black;
+    }
+
+    @media (max-width: 767px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close {
+            right:1.5rem;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close:after {
+        content: '';
+        display: inline-block;
+        vertical-align: middle;
+        -webkit-mask-position: center;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-size: contain;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        background: currentColor;
+        -webkit-mask-image: var(--lp-icon-close);
+        -webkit-mask-image: var(--lp-icon-close);
+        mask-image: var(--lp-icon-close);
+        width: var(--icon-size);
+        height: var(--icon-size);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close img {
+        display: none;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d {
+        overflow: visible;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close {
+        -webkit-transition: all .3s;
+        transition: all .3s;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close:hover {
+        opacity: .8;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close img,#modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .close .lp-close-icon {
+        -webkit-filter: invert(1);
+        filter: invert(1);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download {
+        font-family: var(--global-secondary-font-family);
+        background-color: var(--bgColor, #ffffff);
+        width: 100%;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__col {
+        margin: 0 auto;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .present-image {
+        margin-left: -16px;
+        margin-right: -16px;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-flex-wrap: wrap;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .present-image .ebook-download__col {
+        padding-left: 16px;
+        padding-right: 16px;
+        min-height: 1px;
+        -webkit-flex-basis: auto;
+        -ms-flex-preferred-size: auto;
+        flex-basis: auto;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .present-image .ebook-download__col--form {
+        width: 100%;
+    }
+
+    @media (min-width: 992px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .present-image .ebook-download__col--form {
+            max-width:59.57792208%;
+            -webkit-box-flex: 1;
+            -webkit-flex-grow: 1;
+            -ms-flex-positive: 1;
+            flex-grow: 1;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-flex-direction: column;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            -webkit-box-pack: center;
+            -ms-flex-pack: center;
+            -webkit-justify-content: center;
+            justify-content: center;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .present-image .ebook-download__col--img {
+        width: 100%;
+    }
+
+    @media (min-width: 992px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .present-image .ebook-download__col--img {
+            max-width:40.42207792%;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__header {
+        width: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: end;
+        -ms-flex-pack: end;
+        -webkit-justify-content: flex-end;
+        justify-content: flex-end;
+        margin-bottom: 54px;
+    }
+
+    @media (min-width: 992px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__header {
+            margin-bottom:96px;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__logo-wrapper {
+        height: 49px;
+        max-width: 50%;
+    }
+
+    @media (min-width: 992px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__logo-wrapper {
+            height:76px;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__logo-wrapper img {
+        display: block;
+        max-width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__main-content {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    @media (min-width: 992px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__main-content {
+            max-width:550px;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__main-content .lp-title-group {
+        text-align: left;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__image-block {
+        height: 470px;
+        -webkit-background-position: center;
+        background-position: center;
+        background-repeat: no-repeat;
+        -webkit-background-size: cover;
+        background-size: cover;
+    }
+
+    @media (min-width: 992px) {
+        #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__image-block {
+            height:100%;
+            min-height: 610px;
+        }
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download__image-block img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .custom-select-toggle {
+        color: var(--fontColor, #a7a7a7);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .custom-select-content {
+        background: #ffffff;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .custom-select {
+        position: relative;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group-select {
+        position: relative;
+        margin-bottom: 20px;
+        background: var(--bgColor, #ffffff);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group {
+        margin-bottom: 20px;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input {
+        color: var(--fontColor, #000000);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .custom-select-item {
+        color: var(--fontColor, #000000);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input:focus,#modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input:active {
+        border-color: var(--fontColor, #000000);
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .download-form__footer {
+        position: relative;
+        z-index: 0;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .load-box {
+        margin-top: 10px;
+        position: relative;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .load-box .status-form {
+        position: absolute;
+        opacity: 0;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .loading .status-sending {
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .success .status-done {
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .h-pot {
+        height: 0;
+        width: 0;
+        overflow: hidden;
+        visibility: hidden;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input::-webkit-input-placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input::-moz-placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input:-ms-input-placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .input-group input::placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input::-webkit-input-placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input::-moz-placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input:-ms-input-placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-7cac19ef-bdbb-4cba-8b5b-f1107baa962d .ebook-download .lp-input::placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content {
+        background-color: white;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign {
+        padding: 0!important;
+        padding-bottom: 0!important;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .lp-title-group {
+        margin-bottom: 0;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .ebook-download__main-content {
+        margin-inline:auto;}
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .ebook-download__main-content form {
+        margin-bottom: 0;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .ebook-download__main-content h3 {
+        color: var(--primary-rich-blue, #001A72);
+        margin-bottom: 1rem;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .ebook-download__main-content p {
+        color: var(--lp-color-primary-g-10);
+        margin-bottom: 1.3rem!important;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .lp-disclaimer {
+        margin: 2rem 0;
+        color: #787878;
+        line-height: var(--lineHeight);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .lp-disclaimer a {
+        font-weight: 700;
+        color: var(--primary-rich-blue, #001A72);
+        text-decoration-color: transparent!important;
+        text-underline-offset: 3px;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .lp-disclaimer a:hover,#modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .lp-disclaimer a:focus,#modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .lp-disclaimer a:active {
+        text-decoration-color: var(--lp-color-primary-5-600)!important;
+        color: var(--lp-color-primary-accent-hover);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .download-form__footer.redesign .download-form__submit-btn {
+        position: relative;
+        font-size: 0;
+        display: -webkit-inline-box;
+        display: -webkit-inline-flex;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .download-form__footer.redesign .download-form__submit-btn:before {
+        content: 'Download Guide';
+        font-size: 0.875rem;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .download-form__footer.redesign .download-form__submit-btn:after {
+        content: "";
+        display: inline-block;
+        width: var(--icon-size-large);
+        height: var(--icon-size-large);
+        vertical-align: middle;
+        background: currentColor;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-image: var(--lp-icon-download-2);
+        mask-image: var(--lp-icon-download-2);
+        margin-left: 1rem;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input {
+        border-color: var(--lp-color-primary-5-300);
+        color: var(--lp-color-primary-5-600);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input:active,#modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input:focus {
+        border-color: var(--lp-color-primary-5-600)!important;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group .uf-cus-sel-toggle.is-placeholder {
+        border-color: rgba(0, 0, 0, .4);
+        color: rgba(0, 0, 0, .4);
+    }
+
+    @media (min-width: 993px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content {
+            position:relative;
+        }
+
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            -webkit-transform: translate(-17%, 17%);
+            -moz-transform: translate(-17%, 17%);
+            -ms-transform: translate(-17%, 17%);
+            transform: translate(-17%, 17%);
+            width: 46vw;
+            height: 43vw;
+            background-repeat: no-repeat;
+            background-color: var(--lp-color-primary-accent);
+            -webkit-mask-image: var(--lp-icon-serhant-logo);
+            display: inline-block;
+            vertical-align: middle;
+            -webkit-mask-position: center;
+            -webkit-mask-position: center;
+            mask-position: center;
+            -webkit-mask-size: contain;
+            -webkit-mask-size: contain;
+            mask-size: contain;
+            -webkit-mask-repeat: no-repeat;
+            -webkit-mask-repeat: no-repeat;
+            mask-repeat: no-repeat;
+        }
+
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .ebook-download.redesign .ebook-download__main-content {
+            margin-left: auto;
+            margin-right: 0;
+        }
+    }
+
+    @media (max-width: 560px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .lp-container {
+            padding-inline:1.5rem;
+        }
+    }
+
+    @media (min-width: 993px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .modal-content .lp-container {
+            max-width:1500px;
+            padding-inline:0;padding-right: 110px;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .lp-close-icon {
+        display: none!important;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close {
+        top: 2.5rem;
+        right: 2.5rem;
+        border-radius: var(--border-radius);
+        display: -webkit-inline-box;
+        display: -webkit-inline-flex;
+        display: -ms-inline-flexbox;
+        display: inline-flex;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+        padding: 0;
+        width: var(--icon-circle-size);
+        height: var(--icon-circle-size);
+        border: 1px solid var(--lp-color-primary-5-300);
+        color: black;
+    }
+
+    @media (max-width: 767px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close {
+            right:1.5rem;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close:after {
+        content: '';
+        display: inline-block;
+        vertical-align: middle;
+        -webkit-mask-position: center;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-size: contain;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        background: currentColor;
+        -webkit-mask-image: var(--lp-icon-close);
+        -webkit-mask-image: var(--lp-icon-close);
+        mask-image: var(--lp-icon-close);
+        width: var(--icon-size);
+        height: var(--icon-size);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close img {
+        display: none;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 {
+        overflow: visible;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close {
+        -webkit-transition: all .3s;
+        transition: all .3s;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close:hover {
+        opacity: .8;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close img,#modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .close .lp-close-icon {
+        -webkit-filter: invert(1);
+        filter: invert(1);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download {
+        font-family: var(--global-secondary-font-family);
+        background-color: var(--bgColor, #ffffff);
+        width: 100%;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__col {
+        margin: 0 auto;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .present-image {
+        margin-left: -16px;
+        margin-right: -16px;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-flex-wrap: wrap;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .present-image .ebook-download__col {
+        padding-left: 16px;
+        padding-right: 16px;
+        min-height: 1px;
+        -webkit-flex-basis: auto;
+        -ms-flex-preferred-size: auto;
+        flex-basis: auto;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .present-image .ebook-download__col--form {
+        width: 100%;
+    }
+
+    @media (min-width: 992px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .present-image .ebook-download__col--form {
+            max-width:59.57792208%;
+            -webkit-box-flex: 1;
+            -webkit-flex-grow: 1;
+            -ms-flex-positive: 1;
+            flex-grow: 1;
+            display: -webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            -webkit-flex-direction: column;
+            -ms-flex-direction: column;
+            flex-direction: column;
+            -webkit-box-pack: center;
+            -ms-flex-pack: center;
+            -webkit-justify-content: center;
+            justify-content: center;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .present-image .ebook-download__col--img {
+        width: 100%;
+    }
+
+    @media (min-width: 992px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .present-image .ebook-download__col--img {
+            max-width:40.42207792%;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__header {
+        width: 100%;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: end;
+        -ms-flex-pack: end;
+        -webkit-justify-content: flex-end;
+        justify-content: flex-end;
+        margin-bottom: 54px;
+    }
+
+    @media (min-width: 992px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__header {
+            margin-bottom:96px;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__logo-wrapper {
+        height: 49px;
+        max-width: 50%;
+    }
+
+    @media (min-width: 992px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__logo-wrapper {
+            height:76px;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__logo-wrapper img {
+        display: block;
+        max-width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__main-content {
+        width: 100%;
+        max-width: 100%;
+        margin-left: 0;
+    }
+
+    @media (min-width: 992px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__main-content {
+            max-width:550px;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__main-content .lp-title-group {
+        text-align: left;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__image-block {
+        height: 470px;
+        -webkit-background-position: center;
+        background-position: center;
+        background-repeat: no-repeat;
+        -webkit-background-size: cover;
+        background-size: cover;
+    }
+
+    @media (min-width: 992px) {
+        #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__image-block {
+            height:100%;
+            min-height: 610px;
+        }
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download__image-block img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .custom-select-toggle {
+        color: var(--fontColor, #a7a7a7);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .custom-select-content {
+        background: #ffffff;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .custom-select {
+        position: relative;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group-select {
+        position: relative;
+        margin-bottom: 20px;
+        background: var(--bgColor, #ffffff);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group {
+        margin-bottom: 20px;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input {
+        color: var(--fontColor, #000000);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .custom-select-item {
+        color: var(--fontColor, #000000);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input:focus,#modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input:active {
+        border-color: var(--fontColor, #000000);
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .download-form__footer {
+        position: relative;
+        z-index: 0;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .load-box {
+        margin-top: 10px;
+        position: relative;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .load-box .status-form {
+        position: absolute;
+        opacity: 0;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .loading .status-sending {
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .success .status-done {
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .h-pot {
+        height: 0;
+        width: 0;
+        overflow: hidden;
+        visibility: hidden;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input::-webkit-input-placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input::-moz-placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input:-ms-input-placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .input-group input::placeholder {
+        color: var(--lp-color-primary-5-300);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input::-webkit-input-placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input::-moz-placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input:-ms-input-placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    #modal-994503a4-ba9c-4d81-8107-bd79ef322b58 .ebook-download .lp-input::placeholder {
+        color: var(--fontColor, #a7a7a7);
+        opacity: 1;
+    }
+
+    @-webkit-keyframes load8 {
+        0% {
+            -webkit-transform: rotate(0deg);
+            -moz-transform: rotate(0deg);
+            -ms-transform: rotate(0deg);
+            transform: rotate(0deg);
+        }
+
+        100% {
+            -webkit-transform: rotate(360deg);
+            -moz-transform: rotate(360deg);
+            -ms-transform: rotate(360deg);
+            transform: rotate(360deg);
+        }
+    }
+
+    @keyframes load8 {
+        0% {
+            -webkit-transform: rotate(0deg);
+            -moz-transform: rotate(0deg);
+            -ms-transform: rotate(0deg);
+            transform: rotate(0deg);
+        }
+
+        100% {
+            -webkit-transform: rotate(360deg);
+            -moz-transform: rotate(360deg);
+            -ms-transform: rotate(360deg);
+            transform: rotate(360deg);
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .search-loading {
+        display: block;
+        width: 20px;
+        height: 20px;
+        position: absolute;
+        right: 20px;
+        -webkit-mask-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 23C5.92487 23 1 18.0751 1 12C1 5.92487 5.92487 1 12 1C18.0751 1 23 5.92487 23 12C23 18.0751 18.0751 23 12 23Z' stroke='url(%23paint0_angular_2550_48495)' stroke-width='2' stroke-miterlimit='3.68918' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cdefs%3E%3CradialGradient id='paint0_angular_2550_48495' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='translate(12 12) rotate(90) scale(12)'%3E%3Cstop stop-color='white' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='white'/%3E%3C/radialGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+        mask-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12 23C5.92487 23 1 18.0751 1 12C1 5.92487 5.92487 1 12 1C18.0751 1 23 5.92487 23 12C23 18.0751 18.0751 23 12 23Z' stroke='url(%23paint0_angular_2550_48495)' stroke-width='2' stroke-miterlimit='3.68918' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cdefs%3E%3CradialGradient id='paint0_angular_2550_48495' cx='0' cy='0' r='1' gradientUnits='userSpaceOnUse' gradientTransform='translate(12 12) rotate(90) scale(12)'%3E%3Cstop stop-color='white' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='white'/%3E%3C/radialGradient%3E%3C/defs%3E%3C/svg%3E%0A");
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-animation: load8 1s infinite linear;
+        animation: load8 1s infinite linear;
+        background-color: transparent;
+        background-image: linear-gradient(to bottom, transparent 5%, #666 75%);
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .lp-close {
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        border: 1px solid;
+        -webkit-transition: opacity .5s ease;
+        transition: opacity .5s ease;
+        opacity: .5;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+        right: max(var(--lp-grid-gap-xlarge),5.56vw);
+    }
+
+    @media(hover: hover) and (pointer: fine) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .lp-close:hover {
+            opacity:1;
+        }
+    }
+
+    @media(max-width: 1980px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .lp-close {
+            right:var(--lp-grid-gap-large);
+        }
+    }
+
+    @media(max-width: 1024px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .lp-close {
+            right:var(--lp-grid-gap-medium);
+        }
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .lp-close {
+            width:40px;
+            height: 40px;
+            right: var(--lp-grid-gap-small);
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .lp-close-icon {
+        width: 12px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .in-search-view {
+        height: 80vh;
+        overflow-y: scroll;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search {
+        width: 100%;
+        height: 100vh;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__input-container {
+        position: relative;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        -webkit-box-pack: center;
+        -ms-flex-pack: center;
+        -webkit-justify-content: center;
+        justify-content: center;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__search-input {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 1rem;
+        background-color: #fff;
+        padding-top: 10vh;
+        padding-bottom: 1.5rem;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__default-view {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 12px;
+        margin-top: 1rem;
+    }
+
+    @media (max-width: 1200px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__default-view {
+            -webkit-box-flex-wrap:wrap;
+            -webkit-flex-wrap: wrap;
+            -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__listing-card {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 12px;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-card-price,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-card-address,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-features,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card-feature,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-card-name {
+        margin: 0;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-card-price,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-card-name,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-features,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-title {
+        font-weight: 700;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-features {
+        list-style: none;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 4px;
+        font-size: 12px;
+        -webkit-box-flex-wrap: wrap;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+        margin-top: 8px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card-feature:not(:first-child):before {
+        content: '•';
+        padding-right: 5px;
+        display: inline-block;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-title {
+        text-transform: uppercase;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-title,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__container-card:not(:last-child) {
+        margin-bottom: 12px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-property {
+        width: 50%;
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-property {
+            width:100%;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments {
+        width: 20%;
+        -webkit-box-flex: 1;
+        -webkit-flex-grow: 1;
+        -ms-flex-positive: 1;
+        flex-grow: 1;
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments {
+            width:100%;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__signature-listings {
+        width: 35%;
+        -webkit-box-flex: 1;
+        -webkit-flex-grow: 1;
+        -ms-flex-positive: 1;
+        flex-grow: 1;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-property,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__listings,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments {
+        background-color: #fff;
+        border-radius: 4px;
+        padding: 1.25rem;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner {
+        border-radius: 4px;
+        padding: 1rem;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -webkit-justify-content: space-between;
+        justify-content: space-between;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        margin-bottom: .75rem;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner-image-container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        border-radius: 6px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner-image-container:after {
+        content: '';
+        display: block;
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        top: 0;
+        background: linear-gradient(0deg, rgba(247, 247, 247, 0.6), rgba(247, 247, 247, 0.6)),linear-gradient(90deg, var(--bannerBgColor) 36.21%, rgba(247, 247, 247, 0) 67.63%),linear-gradient(0deg, rgba(0, 0, 0, 0.05), rgba(0, 0, 0, 0.05));
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner-title {
+        color: var(--bannerTextColor);
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner-title,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__banner-btn {
+        position: relative;
+        margin: 0;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__search-results {
+        margin-top: 1.5rem;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__tabs {
+        margin: 1.5rem 0;
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        gap: .5rem;
+        -webkit-box-flex-wrap: wrap;
+        -webkit-flex-wrap: wrap;
+        -ms-flex-wrap: wrap;
+        flex-wrap: wrap;
+        list-style-type: none;
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__tabs {
+            margin:1rem 0;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__tab {
+        --border-radius: 8px;
+        padding: 10px 14px;
+        cursor: pointer;
+        margin: 0;
+        font-size: 14px;
+    }
+
+    @media (hover: hover) and (pointer:fine) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__tab:hover {
+            background-color:var(--lp-color-primary-accent);
+            color: var(--lp-color-primary-1);
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__results {
+        margin-bottom: 100px;
+        height: auto;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result {
+        background: #fff;
+        border-radius: 6px;
+        padding: 20px 10px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result:not(:last-child) {
+        margin-bottom: 1rem;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-header {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-pack: justify;
+        -webkit-justify-content: space-between;
+        justify-content: space-between;
+        padding-bottom: 1rem;
+        border-bottom: 1px solid var(--lp-color-primary-g-2);
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        margin-bottom: 1rem;
+        margin-left: 10px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-header-title {
+        margin: 0;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card {
+        display: -webkit-box;
+        display: -webkit-flex;
+        display: -ms-flexbox;
+        display: flex;
+        gap: 20px;
+        -webkit-align-items: center;
+        -webkit-box-align: center;
+        -ms-flex-align: center;
+        align-items: center;
+        position: relative;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card:not(:last-child) {
+        margin-bottom: 1rem;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card:not(.lp_animation-img-zoom) {
+        padding: 10px;
+        margin-bottom: 0;
+        border-radius: 6px;
+    }
+
+    @media (hover: hover) and (pointer:fine) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card:not(.lp_animation-img-zoom):hover {
+            background-color:#f7f7f7;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-image-container {
+        min-width: 72px;
+        max-width: 72px;
+        height: 56px;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__big-image-container {
+        height: 82px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-card-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-price,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-address,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-name,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-position,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-location {
+        margin: 0;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-location+.universal-search__result-address {
+        margin-left: 25px;
+        font-size: 12px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-location:before {
+        content: '';
+        display: inline-block;
+        -webkit-mask-image: var(--lp-icon-pin-map);
+        mask-image: var(--lp-icon-pin-map);
+        -webkit-mask-position: center;
+        mask-position: center;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        background: var(--lp-color-primary-accent);
+        width: 20px;
+        height: 20px;
+        vertical-align: text-top;
+        margin-right: 5px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-link {
+        color: currentColor;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-link:after {
+        content: '';
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-price,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__result-name {
+        font-weight: 700;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-card,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments-card {
+        -webkit-align-items: flex-start;
+        -webkit-box-align: flex-start;
+        -ms-flex-align: flex-start;
+        align-items: flex-start;
+        -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments-card {
+            width:50%;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__signature-image-container,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-image-container,#modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments-image-container {
+        border-radius: 6px;
+        min-width: 100%;
+        max-width: unset;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-image-container {
+        height: 400px;
+        margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__featured-image-container {
+            height:200px;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments-image-container {
+        height: auto;
+        width: 160px;
+        aspect-ratio: .8;
+        margin-bottom: .5rem;
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__developments-image-container {
+            width:50%;
+        }
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__signature-image-container {
+        height: 87px;
+        min-width: 131px;
+        max-width: 131px;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__tab {
+        text-transform: capitalize;
+    }
+
+    #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__title {
+        color: var(--lp-color-primary-accent);
+    }
+
+    @media (max-width: 768px) {
+        #modal-e1653eba-dcbb-4da3-8af3-0290762a7400 .universal-search__suggested-items[data-container-type="developments"] {
+            display:-webkit-box;
+            display: -webkit-flex;
+            display: -ms-flexbox;
+            display: flex;
+            gap: 12px;
+        }
+    }
